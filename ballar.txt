@@ -1,0 +1,4 @@
+Ali,85
+Vali,67
+Salima,92
+Nodir,55

@@ -1,0 +1,23 @@
+salom
+salom
+salom
+& C:/Users/admin/AppData/Local/Python/bin/python.exe c:/Users/admin/Desktop/txtfayl/3.py
+& C:/Users/admin/AppData/Local/Python/bin/python.exe c:/Users/admin/Desktop/txtfayl/3.py
+yyy
+999
+sss
+& C:/Users/admin/AppData/Local/Python/bin/python.exe c:/Users/admin/Desktop/txtfayl/2.py
+iii
+ss
+& C:/Users/admin/AppData/Local/Python/bin/python.exe c:/Users/admin/Desktop/txtfayl/2.py
+& C:/Users/admin/AppData/Local/Python/bin/python.exe c:/Users/admin/Desktop/txtfayl/2.py
+ali
+ali
+ali
+& C:/Users/admin/AppData/Local/Python/bin/python.exe c:/Users/admin/Desktop/txtfayl/5.py
+salom
+salom
+salom
+salom
+C:\Users\admin\AppData\Local\Python\pythoncore-3.15-64\python.exe c:\Users\admin\Desktop\txtfayl\5.py
+nnnn
