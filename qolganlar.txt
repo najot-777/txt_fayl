@@ -1,2 +1,1 @@
-Vali,67
-Nodir,55
+ali,55

@@ -21,3 +21,6 @@ salom
 salom
 C:\Users\admin\AppData\Local\Python\pythoncore-3.15-64\python.exe c:\Users\admin\Desktop\txtfayl\5.py
 nnnn
+ali,55
+vali,85
+kamron,70
